@@ -21,4 +21,13 @@ fn main() {
     ])));
 
     println!("JSON Value: {:?}", json_value);
+
+    match json_value {
+        Json::Object(obj) => {
+            for (key, value) in obj.iter() {
+                println!("Key: {}, Value: {:?}", key, value);
+            }
+        },
+        _ => println!("Not an object"),
+    }
 }
