@@ -10,3 +10,7 @@ edition = "2024"
 [[example]]
 name = "construct_preorder_inorder"
 path = "examples/nc/trees/construct_preorder_inorder.rs"
+
+[[example]]
+name = "kth_largest"
+path = "examples/nc/heaps/kth_largest.rs"
