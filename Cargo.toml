@@ -4,3 +4,9 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+
+# Cargo only auto-discovers examples/*.rs; nested ones must be listed here.
+# Name = file basename so the VS Code "Run current example" task finds them.
+[[example]]
+name = "construct_preorder_inorder"
+path = "examples/nc/trees/construct_preorder_inorder.rs"
