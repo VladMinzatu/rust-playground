@@ -11,4 +11,12 @@ fn main() {
     assert!("aaabbb".contains("ab"));
 
     assert_eq!('β'.is_alphabetic(), true);
+
+    let quote = "To be or \nnot to be";
+    let mut num_lines: i32 = 0;
+    for (i, line) in quote.lines().enumerate() {
+        println!("Line {}: {}", i, line);
+        num_lines += 1;
+    }
+    println!("Total lines: {}", num_lines);
 }
