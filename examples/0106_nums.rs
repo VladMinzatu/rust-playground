@@ -14,4 +14,8 @@ fn main() {
     } else {
         println!("a is greater than or equal to b");
     }
+
+    let x = (-42.0f32).sqrt();
+    assert!(x.is_nan());
+    // assert_eq!(x, x); // NaN is not equal to itself - will panic
 }
