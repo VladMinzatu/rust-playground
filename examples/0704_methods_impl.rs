@@ -1,3 +1,4 @@
+#[derive(Debug)]
 pub struct Queue {
     items: Vec<i64>
 }
@@ -31,5 +32,6 @@ fn main() {
     println!("Popped: {:?}", queue.pop());
     println!("Popped: {:?}", queue.pop());
 
+    println!("Queue: {:?}", queue);
     just_hanging_around();
 }
