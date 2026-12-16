@@ -3,7 +3,7 @@ pub struct Queue {
 }
 
 impl Queue {
-    pub fn new() -> Self { // associated function, not a method, because it doesn't take &self or &mut self
+    pub fn new() -> Self { // associated function, not a method, because it doesn't take &self or &mut self. Can also say `-> Queue` instead of `-> Self`, btw
         Queue { items: Vec::new() }
     }
 
