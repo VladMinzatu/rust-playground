@@ -19,6 +19,10 @@ impl Queue {
             Some(self.items.remove(0))
         }
     }
+
+    pub fn peek(&self) -> Option<&i64> { // method, because it takes &self, no need for &mut self because we are not modifying the queue
+        self.items.first()
+    }
 }
 
 fn just_hanging_around() { // this is a "free function", btw 
@@ -31,6 +35,7 @@ fn main() {
     queue.push(3);
     println!("Popped: {:?}", queue.pop());
     println!("Popped: {:?}", queue.pop());
+    println!("Peek: {:?}", queue.peek());
 
     println!("Queue: {:?}", queue);
     just_hanging_around();
