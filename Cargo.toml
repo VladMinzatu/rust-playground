@@ -14,3 +14,6 @@ path = "examples/nc/trees/construct_preorder_inorder.rs"
 [[example]]
 name = "kth_largest"
 path = "examples/nc/heaps/kth_largest.rs"
+
+[dev-dependencies]
+rayon = "1.12.0"
